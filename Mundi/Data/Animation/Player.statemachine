@@ -2,18 +2,24 @@
   "EntryState" : "Idle",
   "Nodes" : [{
       "AnimAsset" : "Data/Animation/XBOT_Slow Run.fbx#mixamo.com",
+      "AnimAssetType" : 1,
+      "BlendSpaceAsset" : "",
       "EditorPosX" : 184.000000,
       "EditorPosY" : 249.000000,
       "Loop" : true,
       "Name" : "Run"
     }, {
       "AnimAsset" : "Data/Animation/XBOT_Idle.fbx#mixamo.com",
+      "AnimAssetType" : 1,
+      "BlendSpaceAsset" : "",
       "EditorPosX" : 199.000000,
       "EditorPosY" : -71.000000,
       "Loop" : true,
       "Name" : "Idle"
     }, {
       "AnimAsset" : "Data/Animation/XBOT_Walking.fbx#mixamo.com",
+      "AnimAssetType" : 1,
+      "BlendSpaceAsset" : "",
       "EditorPosX" : 206.000000,
       "EditorPosY" : 83.000000,
       "Loop" : true,
