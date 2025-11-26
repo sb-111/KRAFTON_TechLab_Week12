@@ -95,7 +95,7 @@
             "EmitterNormalsMode" : 0,
             "InterpolationMethod" : 0,
             "LODValidity" : 255,
-            "MaterialPath" : "DerivedDataCache/Particle/Explosion_Alpha.png.dds",
+            "MaterialPath" : "DerivedDataCache/Particle/explosion_medium_alpha.png.dds",
             "MaxDrawCount" : 500,
             "ModuleType" : "UParticleModuleRequired",
             "ScreenAlignment" : 0,
