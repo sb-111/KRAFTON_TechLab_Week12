@@ -454,6 +454,11 @@ Document/*
 # Python Embedded
 /Mundi/ThirdParty/Python/
 
+# FBX SDK (download separately - see README)
+Mundi/ThirdParty/Include/FBX/
+Mundi/ThirdParty/Library/FBX/
+Mundi/ThirdParty/Bin/*/libfbxsdk.dll
+
 # Generated Files
 /Mundi/Generated/
 
